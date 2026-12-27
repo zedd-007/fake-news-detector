@@ -27,7 +27,11 @@ session = ort.InferenceSession(str(MODEL_DIR / "model.onnx"), options,
 app = FastAPI(title="Fake News Detector")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=os.getenv("ALLOWED_ORIGINS", "http://localhost:5173").split(","),
+    allow_origins=[
+        "http://localhost:5173",
+        "https://fake-news-detector-khaki-ten.vercel.app",
+        "https://fake-news-detector-git-main-zaid-11db.vercel.app",
+    ],
     allow_methods=["*"],
     allow_headers=["*"],
 )

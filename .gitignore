@@ -1,0 +1,8 @@
+venv/
+checkpoints/
+fake_news_model/
+full.onnx
+*.csv
+__pycache__/
+node_modules/
+.env
